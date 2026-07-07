@@ -1,0 +1,21 @@
+{
+  "skill_name": "hot-spot-monitor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我监控“Claude Code 更新”，范围是 AI 编程和 coding agent，先跑一轮看看有没有值得发视频的热点。",
+      "expected_output": "The agent should check local service health, create or reuse a monitor with web/twitter/trusted sources, run it, inspect alerts, and summarize whether any credible hot spots appeared."
+    },
+    {
+      "id": 2,
+      "prompt": "为什么我的 AI 热点监控没有邮件和 Twitter 信号？帮我诊断一下配置。",
+      "expected_output": "The agent should call settings and source health APIs, identify missing TwitterAPI.io or SMTP configuration, and explain without exposing secrets."
+    },
+    {
+      "id": 3,
+      "prompt": "给我发一条本地测试推送，验证浏览器通知链路是否可用，不要把它当作真实热点。",
+      "expected_output": "The agent should call the test-alert endpoint, state it is a local test alert, and verify alert visibility without claiming a real hot spot."
+    }
+  ]
+}
+
